@@ -1,0 +1,62 @@
+/* h2{
+    font-size: 55px;
+    font-weight: 500;
+    color: red;
+    width: 300px;
+    height: 120px;
+    background-color: aqua;
+    border: 5px solid black;
+    /* letter-spacing: 5px;    */
+    /* line-height: 60px;  */
+    /* (ылдый,аралыгы) */
+
+    /* /* text-transform: uppercase; (общий тамгалардын аралыгы) */
+    /* text-transform: lowercase; (тамгадарды кичтрейтет)
+    text-transform: capitalize; (баш тамгаларын чонойтот) */ 
+  /* } */
+
+
+
+    /* button{
+    border-radius: 10px;
+    border: none;
+
+} 
+
+
+
+
+input{
+    border: 1px solid red;
+    width: 500px;
+    height: 30px;
+    border-radius: 30px;
+    text-align: center; 
+
+ }
+    
+    
+input::placeholder{
+    color: brown;
+}  */
+
+ body{
+    
+    width: 500px;
+    height: 250px;
+    border: 2px solid blue;
+    margin-left: 150px;
+ }
+ h3{
+    color: aliceblue;
+    text-align: center;
+ }
+ p{
+    color: rgb(89, 56, 56);
+    text-align: center;
+ }
+ h1{
+    color: aliceblue;
+    text-align: center;
+    
+ }

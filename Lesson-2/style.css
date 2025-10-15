@@ -1,0 +1,23 @@
+body{
+    background-color: beige;
+}
+h2{
+    color: red;
+}
+box1{
+    width: 10px;
+}
+box5{
+    height: 10px;
+    width: 5%;
+
+}
+box6{
+    height: 10px;
+    width: 5%;
+}
+box7{
+    height: 50px;
+    width: 5%;
+    margin: 50px;
+}
